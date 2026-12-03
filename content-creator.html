@@ -1,0 +1,191 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Il lato content creator di Alice Bonfant: posti, cibo, attrezzatura e curiosità raccontati sui social."><title>Content Creator · Alice Bonfant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Anton&amp;family=Inter:wght@400;500;600&amp;family=Mrs+Saint+Delafield&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet">
+<style>
+.fab{display:none}
+@media (max-width:760px){.fab{display:inline-flex;position:fixed;right:16px;bottom:16px;z-index:60;align-items:center;gap:8px;min-height:52px;padding:0 22px;border-radius:999px;background:#4D0E12;color:#F6F0DA !important;text-decoration:none;font-weight:700;font-size:16px;box-shadow:0 10px 24px -8px rgba(35,24,21,0.55)}}
+
+body{margin:0;background:#F6F0DA}
+a{color:#4D0E12}a:hover{color:#7A1E26}
+.nav a{color:#F6F0DA;text-decoration:none;font-size:13px;letter-spacing:0.14em;text-transform:uppercase}
+.nav a:hover{color:#E8C8C8}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#4D0E12;color:#F6F0DA !important;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase}
+.btn:hover{background:#7A1E26}
+.btn-light{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#F6F0DA;color:#4D0E12 !important;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase}
+.marquee{display:flex;width:max-content;animation:scorri 32s linear infinite}
+@keyframes scorri{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee{animation:none}}
+@media (max-width:760px){.hero-name{font-size:84px !important}h2{font-size:44px !important}.polaroid{display:none !important}.big-anton{font-size:72px !important}}
+@media (max-width:760px){.hero-title{font-size:52px !important}h3{font-size:26px !important}}
+.panel{margin:20px 16px !important;border-radius:44px}
+.ribbon{transform:rotate(-1.6deg);margin:28px -24px !important;box-shadow:0 12px 24px -16px rgba(35,24,21,0.5)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn,.btn-light,a[href]{transition:background .25s ease,transform .25s ease,color .25s ease}
+.btn:hover{transform:translateY(-2px)}
+@media (max-width:760px){.panel{margin:12px 8px !important;border-radius:28px}}
+@media (max-width:760px){
+  section{padding-top:64px !important;padding-bottom:64px !important}
+  section.hero-sec{padding-top:40px !important;padding-bottom:40px !important}
+  h2{font-size:40px !important;line-height:1.05 !important}
+  .big-quote{font-size:38px !important}
+  .btn,.btn-light{white-space:normal;text-align:center;line-height:1.3;padding:12px 24px !important;height:auto}
+  .cc-grid{grid-template-columns:repeat(2,1fr) !important;gap:12px !important}
+  .contact-form{padding:24px !important;min-width:0 !important;flex-basis:100% !important}
+  .contact-form .choice{min-height:48px;font-size:15px;padding:10px 14px}
+  .proj-grid{grid-template-columns:1fr !important}
+  .ribbon{margin:12px -24px !important}
+  header.nav{position:static !important}
+}
+.cc-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.cc-filters input{position:absolute;opacity:0;pointer-events:none}
+.cc-filters label{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #4D0E12;color:#4D0E12;font-weight:600;font-size:15px;cursor:pointer;transition:background .2s,color .2s}
+.cc-filters label:hover{background:#E8C8C8}
+.cc-filters input:checked+label{background:#4D0E12;color:#F6F0DA}
+.cc-filters input:focus-visible+label{outline:2px solid #7A1E26;outline-offset:3px}
+section:has(#f-food:checked) .cc-grid article:not([data-cat~="food"]),
+section:has(#f-attr:checked) .cc-grid article:not([data-cat~="attr"]),
+section:has(#f-posti:checked) .cc-grid article:not([data-cat~="posti"]),
+section:has(#f-life:checked) .cc-grid article:not([data-cat~="life"]){display:none}
+
+@media (max-width:760px){
+  header.nav > div{padding:14px 16px !important;gap:8px !important}
+  header.nav nav{gap:6px 16px !important;flex-wrap:nowrap !important;width:100%;justify-content:space-between}
+  .nav a{font-size:11.5px !important;letter-spacing:0.08em !important;white-space:nowrap}
+  header.nav > div > a:first-child{font-size:24px !important;letter-spacing:0 !important}
+  p[style*="font-size:22px"]{font-size:18px !important;line-height:1.55 !important}
+  p[style*="font-size:21px"],p[style*="font-size:20px"],p[style*="font-size:19px"]{font-size:17px !important;line-height:1.6 !important}
+  p[style*="font-size:18px"],li p[style*="font-size:18px"]{font-size:16px !important}
+  .hero-art:not(.chi-art){height:380px !important}
+  .postit{margin-top:32px !important;width:240px !important;padding:20px !important;font-size:22px !important}
+  .ff-box{padding:20px !important;gap:6px !important}
+  .ff-box > p:first-child{font-size:24px !important}
+}
+
+.nav-cta{display:none}
+@media (max-width:760px){
+  header.nav{position:sticky !important;top:0 !important;z-index:60 !important}
+  header.nav > div{padding:10px 16px !important;row-gap:6px !important}
+  header.nav > div > a:first-child{font-size:22px !important}
+  .nav-cta{display:inline-flex !important;align-items:center;margin-left:auto;min-height:34px;padding:0 16px;border-radius:999px;background:#F6F0DA;color:#4D0E12 !important;font-size:13px !important;font-weight:700;letter-spacing:0.04em !important;text-transform:none !important;text-decoration:none}
+  .qnav{top:76px !important}
+  section[id]{scroll-margin-top:140px !important}
+  .fab{display:none !important}
+}
+.totop{display:inline-block;margin-top:14px;color:#E8C8C8 !important;font-size:14px;font-weight:600;text-decoration:none}
+</style>
+</head><body>
+<div style="font-family:Inter, system-ui, sans-serif;color:#231815;background:#F6F0DA;overflow-x:clip">
+
+  <header class="nav" style="background:#4D0E12;position:sticky;top:0;z-index:50">
+    <div style="max-width:1240px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between">
+      <a href="/" style="font-family:'Instrument Serif', serif;font-size:26px;letter-spacing:0;text-transform:none">Alice <em>Bonfant</em></a>
+      <a class="nav-cta" href="contatti.html">Scrivimi</a>
+      <nav style="display:flex;flex-wrap:wrap;gap:12px 28px">
+        <a href="/#chi-sono">Chi sono</a>
+        <a href="servizi.html">Servizi</a>
+        <a href="content-creator.html" style="color:#E8C8C8;border-bottom:1px solid #E8C8C8">Content Creator</a>
+        <a href="contatti.html">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-sec" style="max-width:1240px;margin:0 auto;padding:64px 24px 72px">
+    <p style="margin:0 0 20px;font-size:13px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#7A1E26">Content Creator</p>
+    <h1 class="hero-title" style="margin:0 0 32px;font-family:'Instrument Serif', serif;font-weight:400;font-size:76px;line-height:1;letter-spacing:-0.01em;max-width:900px">Provo tutto, <em style="color:#7A1E26">spesso solo per curiosità.</em></h1>
+    <p style="margin:0;font-size:21px;line-height:1.65;color:#4A2E27;max-width:760px">Ho sempre creato contenuti per gli altri, ma a volte anche per me stessa, perché è la mia passione e non smetterò mai di raccontare ciò che scopro e che mi circonda: un posto nuovo, un prodotto, un'attrezzatura appena arrivata. Provo tutto, spesso solo per curiosità: se un ristorante diventato virale è davvero come lo raccontano, se un gadget funziona come promette. E ho iniziato a documentarlo, invece di tenerlo solo per me.</p>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:0 24px 104px">
+    <div class="cc-filters" role="radiogroup" aria-label="Filtra i video">
+      <input type="radio" name="cc-f" id="f-tutti" checked><label for="f-tutti">Tutti</label>
+      <input type="radio" name="cc-f" id="f-food"><label for="f-food">Food</label>
+      <input type="radio" name="cc-f" id="f-attr"><label for="f-attr">Attrezzatura</label>
+      <input type="radio" name="cc-f" id="f-posti"><label for="f-posti">Posti e Sardegna</label>
+      <input type="radio" name="cc-f" id="f-life"><label for="f-life">Lifestyle</label>
+    </div>
+    <div class="cc-grid" style="display:grid;grid-template-columns:repeat(5, minmax(0, 1fr));gap:20px">
+      <article data-cat="food" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6kNjJ/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#E8C8C8;color:#4D0E12;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#E8C8C8;font-size:13px;font-weight:600">food · locale</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Andiamo a provare insieme Pummarola a Cagliari.</p>
+      </article>
+      <article data-cat="food posti" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6BNvD/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#A5BCD6;color:#231815;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#E8C8C8;font-size:13px;font-weight:600">food · viaggio</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Ti consiglio i posti top dove mangiare a Verona.</p>
+      </article>
+      <article data-cat="attr" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6UEa3/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#E8C8C8;color:#4D0E12;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;border:1.5px solid #4D0E12;padding:3px 11px;font-size:13px;font-weight:600">attrezzatura</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Testiamo l'8x dell'iPhone 17 Pro.</p>
+      </article>
+      <article data-cat="food" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6BnYU/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#E6DCCB;color:#4D0E12;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#E8C8C8;font-size:13px;font-weight:600">food</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Ti consiglio ricette se sei a dieta.</p>
+      </article>
+      <article data-cat="attr" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m65a8x/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#A5BCD6;color:#231815;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;border:1.5px solid #4D0E12;padding:3px 11px;font-size:13px;font-weight:600">attrezzatura</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Ti faccio scoprire le caratteristiche dell'Osmo Mobile 7P.</p>
+      </article>
+      <article data-cat="posti" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6mUSw/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#4D0E12;color:#F6F0DA;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#A5BCD6;font-size:13px;font-weight:600">posto</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Scopriamo insieme le calette di Carloforte.</p>
+      </article>
+      <article data-cat="life" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8mMfN23/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#A5BCD6;color:#4D0E12;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#A5BCD6;font-size:13px;font-weight:600">unboxing</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Scartiamo insieme il regalo di Old Wild West.</p>
+      </article>
+      <article data-cat="life" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6SM7a/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#4D0E12;color:#F6F0DA;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;border:1.5px solid #4D0E12;padding:3px 11px;font-size:13px;font-weight:600">haul · lifestyle</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Haul: vi faccio vedere cosa ho comprato.</p>
+      </article>
+      <article data-cat="food sl" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6LP24/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#E6DCCB;color:#4D0E12;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#E8C8C8;font-size:13px;font-weight:600">food · senza lattosio</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Provo l'ennesimo prodotto senza lattosio.</p>
+      </article>
+      <article data-cat="life" style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://vm.tiktok.com/ZN8m6yPUS/" target="_blank" rel="noopener" style="aspect-ratio:9/16;border-radius:22px;background:#A5BCD6;color:#231815;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l15 10-15 10z" fill="currentColor"/></svg><span>Guarda su TikTok</span></a>
+        <span style="align-self:flex-start;padding:4px 12px;border-radius:999px;background:#A5BCD6;font-size:13px;font-weight:600">negozi · inspo</span>
+        <p style="margin:0;font-size:16px;line-height:1.5">Andiamo da Tiger e vi consiglio i regali di Natale.</p>
+      </article>
+    </div>
+    <div style="margin-top:48px;display:flex;justify-content:center">
+      <a class="btn" href="https://www.tiktok.com/@alicebonfant" target="_blank" rel="noopener">Seguimi su TikTok →</a>
+    </div>
+  </section>
+
+  <section class="panel" style="background:#4D0E12;color:#F6F0DA;padding:104px 24px">
+    <div style="max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:32px;text-align:center">
+      <h2 style="margin:0;font-family:'Instrument Serif', serif;font-weight:400;font-size:48px;letter-spacing:-0.01em;line-height:1.08">Hai un prodotto, un servizio o una realtà che <em style="color:#E8C8C8">merita di essere raccontata?</em></h2>
+      <p style="margin:-12px 0 0;font-size:20px;line-height:1.55;color:#EBD9D5;max-width:640px">Ci metto la faccia io: giro il video e lo pubblichiamo dove ha più senso per te, sui miei profili o in collaborazione con i tuoi.</p>
+      <a href="contatti.html#scegli-racconto" style="display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 34px;border-radius:999px;background:#E8C8C8;color:#231815;text-decoration:none;font-weight:700;font-size:18px">Parliamone <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+
+  <footer style="background:#4D0E12;color:#F6F0DA;padding:32px 24px">
+    <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px">
+      <span>Alice Bonfant · Social Media Manager e Digital Marketing Specialist · Cagliari</span>
+      <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="https://www.instagram.com/alice.bonfant/" style="color:#F6F0DA">Instagram</a><a href="https://www.linkedin.com/in/alice-bonfant-b72497259" style="color:#F6F0DA">LinkedIn</a><a href="https://www.tiktok.com/@alicebonfant" style="color:#F6F0DA">TikTok</a></span>
+    </div>
+    <div style="max-width:1240px;margin:20px auto 0;padding-top:16px;border-top:1px solid rgba(246,240,218,0.2);display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12px;opacity:0.8">
+      <span>P.IVA 04181570922</span><a href="privacy.html" style="color:#F6F0DA">Privacy policy</a><a href="privacy.html#cookie" style="color:#F6F0DA">Cookie policy</a>
+    </div>
+    <a class="totop" href="#">↑ Torna su</a>
+  </footer>
+</div>
+<script>
+(function(){
+  if(window.innerWidth>760){document.querySelectorAll('details.desk-open').forEach(function(d){d.open=true;});}
+  document.addEventListener('click',function(e){var a=e.target.closest('.totop'); if(a){e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'});}});
+  function pre(){var h=location.hash.slice(1); if(h.indexOf('scegli-')!==0) return; var r=document.getElementById(h); if(r&&r.type==='radio'){r.checked=true; var f=r.closest('form'); if(f){f.scrollIntoView(); window.scrollBy(0,-90);}}}
+  window.addEventListener('hashchange',pre); pre();
+})();
+</script></body></html>
